@@ -2,10 +2,12 @@
 
 ***
 
+Screenshot:
 ![Screenshot](https://raw.githubusercontent.com/Goosly/wca-scorecards/master/src/screenshot/screenshot-for-wiki.jpg)
 
 ***
 
+Scorecards will look like:
 ![Example scorecards](https://raw.githubusercontent.com/Goosly/wca-scorecards/master/src/screenshot/scorecards-example-for-wiki.png)
 
 ***
@@ -29,4 +31,4 @@ Subsequent rounds will always be split in two groups - the slowest half and the 
 
 # First rounds
 
-Wca-scorecards provides scorecards for first rounds too, though they are not recommended. Instead, you should be using a grouping tool like AGE or Groupifier to create scorecards for first rounds (since these will be sorted by group, instead of alphabetically, which will save you a lot of time). If you really want to use first round scorecards from wca-scorecards, you should start by opening all first rounds in WCA Live and Synchronize.
+Wca-scorecards provides scorecards for first rounds too, though they are not recommended. Instead, you should be using a grouping tool like AGE or Groupifier to create scorecards for first rounds (since these will be sorted by group, instead of alphabetically, which will save you the nightmare of sorting scorecards into groups manually). If for some reason you really want to use first round scorecards from wca-scorecards, you should start by opening all first rounds in WCA Live and Synchronize.
