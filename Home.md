@@ -1,5 +1,13 @@
 [Wca-scorecards](https://goosly.github.io/wca-scorecards/) provides a simple way to print scorecards for subsequent rounds during a competition, with as few clicks and scrolling as possible. The scorecards have clear instructions for judges and competitors regarding time limits and cutoffs.
 
+***
+
+![Screenshot](https://raw.githubusercontent.com/Goosly/wca-scorecards/9f7554794df8dc2563ea15400a60c5ba7456bf5b/src/screenshot/screenshot-for-wiki.jpg)
+
+
+***
+
+
 # How to
 
 The flow is very straight-forward:
