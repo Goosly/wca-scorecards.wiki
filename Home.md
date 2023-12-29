@@ -27,7 +27,7 @@ If you already know that a person will be missing for the next round, quit him/h
 
 # Groups
 
-Subsequent rounds will always be split in two groups - the slowest half and the fastest half.
+Subsequent rounds will always be split in the specified number of groups, sorted by ranking in the previous round.
 
 # First rounds
 
